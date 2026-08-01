@@ -1,0 +1,1 @@
+The 1612x Microprocessor is a custom-built 16-bit CPU designed and implemented using Logisim for a Computer Organization and Architecture (COA) laboratory project. This project demonstrates the internal working of a basic processor, including instruction fetch, decode, execute cycles, ALU operations, register management, and memory interfacing.
